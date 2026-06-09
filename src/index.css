@@ -1,0 +1,46 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body { @apply bg-gray-50 text-gray-900 text-sm; }
+}
+
+@layer components {
+  .btn        { @apply px-4 py-2 rounded font-medium transition-colors focus:outline-none focus:ring-2 focus:ring-offset-1; }
+  .btn-primary { @apply btn bg-blue-700 text-white hover:bg-blue-800 focus:ring-blue-500; }
+  .btn-success { @apply btn bg-green-600 text-white hover:bg-green-700 focus:ring-green-500; }
+  .btn-danger  { @apply btn bg-red-600  text-white hover:bg-red-700  focus:ring-red-500; }
+  .btn-warning { @apply btn bg-amber-500 text-white hover:bg-amber-600 focus:ring-amber-400; }
+  .btn-ghost   { @apply btn bg-gray-100 text-gray-700 hover:bg-gray-200 focus:ring-gray-400; }
+  .btn-sm      { @apply px-2 py-1 text-xs rounded; }
+
+  .input   { @apply w-full border border-gray-300 rounded px-3 py-2 focus:outline-none focus:ring-2 focus:ring-blue-400 focus:border-transparent; }
+  .label   { @apply block text-xs font-semibold text-gray-600 mb-1 uppercase tracking-wide; }
+  .card    { @apply bg-white rounded-lg border border-gray-200 shadow-sm; }
+  .section { @apply card p-6; }
+
+  .table-wrap { @apply overflow-x-auto rounded-lg border border-gray-200; }
+  table    { @apply w-full text-left; }
+  thead    { @apply bg-gray-50 border-b border-gray-200; }
+  th       { @apply px-4 py-3 text-xs font-semibold text-gray-500 uppercase tracking-wider; }
+  td       { @apply px-4 py-3 text-sm border-b border-gray-100; }
+  tbody tr { @apply hover:bg-gray-50 transition-colors; }
+
+  .badge         { @apply inline-block px-2 py-0.5 rounded text-xs font-semibold; }
+  .badge-green   { @apply badge bg-green-100 text-green-800; }
+  .badge-blue    { @apply badge bg-blue-100 text-blue-800; }
+  .badge-yellow  { @apply badge bg-yellow-100 text-yellow-800; }
+  .badge-red     { @apply badge bg-red-100 text-red-800; }
+  .badge-gray    { @apply badge bg-gray-100 text-gray-700; }
+
+  .page-title  { @apply text-xl font-bold text-gray-800 mb-6; }
+  .form-grid   { @apply grid grid-cols-1 md:grid-cols-2 gap-4; }
+  .form-group  { @apply flex flex-col; }
+  .divider     { @apply border-t border-gray-200 my-4; }
+  .badge-purple  { @apply badge bg-purple-100 text-purple-800; }
+  .badge-sm      { @apply text-xs font-medium px-2 py-0.5 rounded-full; }
+  .btn-success-sm { @apply px-2 py-1 text-xs rounded bg-green-600 text-white hover:bg-green-700; }
+  .btn-danger-sm  { @apply px-2 py-1 text-xs rounded bg-red-600 text-white hover:bg-red-700; }
+
+}
